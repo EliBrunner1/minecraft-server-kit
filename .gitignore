@@ -1,0 +1,52 @@
+# ── Minecraft world data ──────────────────────────────────────────
+server/world/
+server/world_nether/
+server/world_the_end/
+
+# ── Server jar (downloaded by setup.py) ───────────────────────────
+server/*.jar
+
+# ── Server logs & crash reports ───────────────────────────────────
+server/logs/
+server/crash-reports/
+server/debug/
+
+# ── PaperMC runtime directories (auto-generated) ──────────────────
+server/cache/
+server/config/
+server/plugins/
+server/libraries/
+server/versions/
+server/bundler/
+
+# ── Backups (large zip files) ──────────────────────────────────────
+backups/*.zip
+
+# ── Playit.gg (may contain tokens / private addresses) ────────────
+playit.toml
+*.token
+*.key
+.playit/
+
+# ── Python artifacts ──────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ── OS junk ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor files ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Private / sensitive files ─────────────────────────────────────
+config/private*
+*.secret
+.env

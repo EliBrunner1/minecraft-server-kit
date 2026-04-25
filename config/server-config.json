@@ -1,0 +1,20 @@
+{
+  "_comment": "Edit these settings, then run: python scripts/setup.py",
+
+  "server_name": "My Minecraft Server",
+
+  "ram_min": "1G",
+  "ram_max": "4G",
+
+  "port": 25565,
+  "difficulty": "normal",
+  "gamemode": "survival",
+  "max_players": 20,
+
+  "whitelist": false,
+  "online_mode": true,
+
+  "motd": "A Minecraft Server §apowered by PaperMC",
+  "level_name": "world",
+  "view_distance": 10
+}
